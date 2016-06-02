@@ -11,4 +11,4 @@ In order to guarantee the quality, the dataset is under revision. To encourage r
 
 # 3. Citation
 If you use the dataset, please kindly cite the following paper:
-1. Liu, X., Liu, W., Ma, H., Fu, H.: Large-scale vehicle re-identification in urban surveillance videos. In: IEEE International Conference on Multimedia and Expo. (2016) accepted.
+* 1. Liu, X., Liu, W., Ma, H., Fu, H.: Large-scale vehicle re-identification in urban surveillance videos. In: IEEE International Conference on Multimedia and Expo. (2016) accepted.
